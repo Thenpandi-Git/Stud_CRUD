@@ -1,0 +1,117 @@
+* {
+    font-family: Arial, sans-serif;
+    box-sizing: border-box;
+}
+
+body {
+    background: #3597f9;
+    display: flex;
+    justify-content: center;
+    padding-top: 40px;
+}
+#search{
+    margin-bottom: 10px;
+    display: flex;
+    justify-content: center;
+    justify-content: space-b;
+}
+
+.container {
+    width: 750px;
+    background: rgb(226, 229, 207);
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+
+h1 {
+    text-align: center;
+}
+#insert{
+    display: grid;
+    grid-template-columns: auto auto;
+    gap: 12px;
+    margin-bottom: 20px;
+    
+}
+
+
+input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+#btn1{
+    width: 15vh;
+    background-color: #0037ff;
+    margin-left: 10px;
+}
+.bb{
+    width: 15vh;
+    background-color: #d32f2f;
+    margin-left: 10px;
+}
+#btn{
+    width: 100vh;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-bottom: 20px;
+} 
+.sub{
+    width: 10vh;
+    display: flex;
+    justify-content: center;
+    background-color: #0037ff;
+} 
+.cl{
+    width: 10vh;
+    display: flex;
+    justify-content: center;
+    background-color: #d32f2f;
+} 
+button {
+    padding: 10px;
+    background: #1976d2;
+    color: white;
+    border-color: #0002035d;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #505153;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+th {
+    background: #f0f0f0;
+}
+
+.action-btn {
+    padding: 5px 8px;
+    margin: 0 3px;
+    border-radius: 4px;
+    font-size: 12px;
+}
+#change{
+    width: 20vh;
+    margin-bottom: 5px;
+    justify-content: space-between;
+}
+.edit{
+    background-color: #0cee62;
+}
+.delete{
+    background-color: #d32f2f;
+}
